@@ -2172,8 +2172,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player.PlayerMovement
   InputActionAsset: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
-  walkSpeed: 5
+  walkSpeed: 10
   jumpForce: 50
+  _acceleration: 15
+  _deceleration: 8
+  debug_actualSpeed: {x: 0, y: 0}
   groundSensor: {fileID: 1903559196}
   leftWallSensor: {fileID: 2017466917}
   rightWallSensor: {fileID: 398913766}
